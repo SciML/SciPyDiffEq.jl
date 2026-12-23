@@ -1,7 +1,7 @@
 # SciPyDiffEq.jl
 
-[![Join the chat at https://gitter.im/JuliaDiffEq/Lobby](https://badges.gitter.im/JuliaDiffEq/Lobby.svg)](https://gitter.im/JuliaDiffEq/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Build Status](https://github.com/SciML/SciPyDiffEq.jl/workflows/CI/badge.svg)](https://github.com/SciML/SciPyDiffEq.jl/actions?query=workflow%3ACI)
+[![Join the chat at https://julialang.zulipchat.com #sciml-bridged](https://img.shields.io/static/v1?label=Zulip&message=chat&color=9558b2&labelColor=389826)](https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged)
+[![Build Status](https://github.com/SciML/SciPyDiffEq.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/SciML/SciPyDiffEq.jl/actions/workflows/CI.yml)
 
 SciPyDiffEq.jl is a common interface binding for the
 [SciPy solve_ivp module](https://docs.scipy.org/doc/scipy/reference/generated/scipy.integrate.solve_ivp.html#scipy.integrate.solve_ivp)
