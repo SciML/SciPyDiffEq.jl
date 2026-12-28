@@ -276,12 +276,14 @@ interp_summary(::PyInterpolation) = "Interpolation from SciPy"
         # Only precompile if scipy is available
         # This check is needed because PyCall may not have scipy at precompile time
         try
-            pyimport("scipy.integrate")
+            copy!(integrate, pyimport("scipy.integrate"))
             prob = ODEProblem(_precompile_f, _precompile_u0, _precompile_tspan)
             # Precompile the most commonly used solver (RK45)
             solve(prob, RK45())
         catch
             # scipy not available at precompile time, skip workload
+        finally
+            copy!(integrate, PyNULL())
         end
     end
 end
